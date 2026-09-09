@@ -14,20 +14,37 @@ The belt-memory system starts your pointer at cell #0. You manipulate the positi
 # Characters
 
 *`@` - Prints the value inside of the current cell via the ASCII values. E.x: If the value of the cell is 48, it will print "0".
+
 *`&` - Moves the pointer 10 cells to the right.
+
 *`3` - Moves the pointer 10 cells to the left.
-*`-` - Increase the current cells value by 2
-*`F` - Decrease the current cells value 1
+
+*`-` - Increase the current cells value by 2.
+
+*`F` - Decrease the current cells value 1.
+
 *`+` - Receive input from the user. (Still testing)
-*`)` - Sets the current cells value to 0
-*`(` - Stops the program with error code 1
-*`L` - Sets the current cells value to 9
-*`>` - Print the currently selected Cells number
-*`#` - Copies the value of the cell to the right and pastes it into the selected cell
-*`Y` - Switches the cell values with the cell to the right
-*`!` - Switches the cell values with the cell to the left
-*`o` - Copies the value of the cell to the left
-*`}` - Multiplies the current cell value by 2
-*`=` - Divides the current cell value by 2 then rounds to the nearest whole number
+*`)` - Sets the current cells value to 0.
+
+*`(` - Stops the program with error code 1.
+
+*`L` - Sets the current cells value to 9.
+
+*`>` - Print the currently selected Cells number.
+
+*`#` - Copies the value of the cell to the right and pastes it into the selected cell.
+
+*`Y` - Switches the cell values with the cell to the right.
+
+*`!` - Switches the cell values with the cell to the left.
+
+*`o` - Copies the value of the cell to the left.
+
+*`}` - Multiplies the current cell value by 2.
+
+*`=` - Divides the current cell value by 2 then rounds to the nearest whole number.
+
 *`[` Starts a loop. The loop with continue infinitely until the cell selected when the loop is started is equal to 0.
-*`]` Ends the loop. If the starting cell is equal to 0, the loop will end
+
+*`]` Ends the loop. If the starting cell is equal to 0, the loop will end.
+
